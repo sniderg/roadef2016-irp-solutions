@@ -5,46 +5,51 @@
       <index>0</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>664</start>
+      <start>663</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>158</point>
-          <arrival>690</arrival>
+          <arrival>689</arrival>
           <Quantity>1045.2597113037102</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>171</point>
-          <arrival>787</arrival>
+          <arrival>786</arrival>
           <Quantity>1889.4220214843685</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>157</point>
-          <arrival>891</arrival>
-          <Quantity>5390.387520480354</Quantity>
+          <point>97</point>
+          <arrival>874</arrival>
+          <Quantity>180.48189013671853</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>182</point>
-          <arrival>947</arrival>
+          <arrival>922</arrival>
           <Quantity>412.64701904297056</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>60</point>
-          <arrival>985</arrival>
+          <arrival>960</arrival>
           <Quantity>3802.775219726559</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>157</point>
+          <arrival>1019</arrival>
+          <Quantity>5367.915888183605</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>48</point>
-          <arrival>1057</arrival>
-          <Quantity>382.5174721954371</Quantity>
+          <arrival>1090</arrival>
+          <Quantity>42.707214355468864</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>3</point>
-          <arrival>1137</arrival>
-          <Quantity>398.9910357666016</Quantity>
+          <arrival>1170</arrival>
+          <Quantity>580.7910357666017</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>1190</arrival>
+          <arrival>1223</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
@@ -53,37 +58,32 @@
       <index>1</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>937</start>
+      <start>983</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>10</point>
-          <arrival>1034</arrival>
+          <arrival>1080</arrival>
           <Quantity>11164.39772129059</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>42</point>
+          <arrival>1310</arrival>
+          <Quantity>4894.203283691398</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>95</point>
-          <arrival>1264</arrival>
+          <arrival>1365</arrival>
           <Quantity>3405.47373046875</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>42</point>
-          <arrival>1319</arrival>
-          <Quantity>6430.12854824066</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>1492</arrival>
-          <Quantity>-21000.0</Quantity>
+          <arrival>1539</arrival>
+          <Quantity>-16945.244735450706</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>4</point>
-          <arrival>1591</arrival>
-          <Quantity>14258.069999999887</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>1691</arrival>
-          <Quantity>-14258.070000099888</Quantity>
+          <arrival>1638</arrival>
+          <Quantity>18481.16999999997</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -91,27 +91,27 @@
       <index>2</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>1315</start>
+      <start>1585</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>26</point>
-          <arrival>1357</arrival>
-          <Quantity>956.2143530273397</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>76</point>
-          <arrival>1450</arrival>
-          <Quantity>5089.568652343751</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>81</point>
-          <arrival>1511</arrival>
-          <Quantity>304.2169946289057</Quantity>
+          <arrival>1664</arrival>
+          <Quantity>310.2169946289057</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>8</point>
-          <arrival>1545</arrival>
+          <arrival>1698</arrival>
           <Quantity>7000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>76</point>
+          <arrival>1768</arrival>
+          <Quantity>2727.472519943194</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>26</point>
+          <arrival>1877</arrival>
+          <Quantity>1944.912109375</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -119,12 +119,17 @@
       <index>3</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>2591</start>
+      <start>2559</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>2624</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>2592</arrival>
+          <Quantity>-11982.601624047102</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>123</point>
+          <arrival>2691</arrival>
+          <Quantity>1.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>28</point>
@@ -134,32 +139,32 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>2</point>
           <arrival>2777</arrival>
-          <Quantity>5183.393872070297</Quantity>
+          <Quantity>6095.04391733632</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>47</point>
           <arrival>2827</arrival>
-          <Quantity>5016.76431264416</Quantity>
+          <Quantity>4274.17426757813</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>99</point>
           <arrival>2886</arrival>
-          <Quantity>936.8074523925782</Quantity>
+          <Quantity>766.7474523925786</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>2976</arrival>
-          <Quantity>-13350.0</Quantity>
+          <Quantity>-12754.949545117159</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>178</point>
           <arrival>3075</arrival>
-          <Quantity>2043.021763476565</Quantity>
+          <Quantity>2051.19130859375</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>162</point>
           <arrival>3130</arrival>
-          <Quantity>7564.32329101562</Quantity>
+          <Quantity>6948.563290915598</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>127</point>
@@ -169,7 +174,7 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>185</point>
           <arrival>3258</arrival>
-          <Quantity>827.1808</Quantity>
+          <Quantity>839.7208</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>108</point>
@@ -182,37 +187,32 @@
       <index>4</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>3712</start>
+      <start>3547</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>104</point>
-          <arrival>3834</arrival>
-          <Quantity>2210.9153442382812</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>169</point>
-          <arrival>3907</arrival>
-          <Quantity>102.07625488281404</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>128</point>
-          <arrival>3966</arrival>
-          <Quantity>18687.008400978906</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>4154</arrival>
+          <arrival>3580</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>57</point>
-          <arrival>4268</arrival>
-          <Quantity>20952.490917968753</Quantity>
+          <arrival>3694</arrival>
+          <Quantity>20165.990917968833</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>4377</arrival>
-          <Quantity>-20952.490918068754</Quantity>
+          <arrival>3803</arrival>
+          <Quantity>-20165.990918068834</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>128</point>
+          <arrival>3990</arrival>
+          <Quantity>18778.38465586172</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>104</point>
+          <arrival>4099</arrival>
+          <Quantity>2221.615344238281</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -220,56 +220,51 @@
       <index>5</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>4090</start>
+      <start>4115</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>4123</arrival>
+          <arrival>4148</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>138</point>
-          <arrival>4208</arrival>
-          <Quantity>529.4400000000078</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>143</point>
-          <arrival>4272</arrival>
-          <Quantity>2940.058776655438</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>150</point>
-          <arrival>4332</arrival>
-          <Quantity>341.8911858743777</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>80</point>
-          <arrival>4366</arrival>
-          <Quantity>2137.44660644531</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>23</point>
-          <arrival>4417</arrival>
-          <Quantity>2005.7787231445309</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>48</point>
-          <arrival>4459</arrival>
-          <Quantity>332.3897421600341</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>51</point>
-          <arrival>4546</arrival>
-          <Quantity>4180.111791992191</Quantity>
+          <arrival>4233</arrival>
+          <Quantity>637.0401785226386</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>184</point>
-          <arrival>4660</arrival>
-          <Quantity>882.8831738281315</Quantity>
+          <arrival>4310</arrival>
+          <Quantity>409.28317382812793</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>143</point>
+          <arrival>4394</arrival>
+          <Quantity>2940.058776655489</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>150</point>
+          <arrival>4454</arrival>
+          <Quantity>953.5807495117189</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>80</point>
+          <arrival>4488</arrival>
+          <Quantity>2193.5466064453094</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>23</point>
+          <arrival>4539</arrival>
+          <Quantity>2005.7787231445309</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>51</point>
+          <arrival>4624</arrival>
+          <Quantity>4210.71179199219</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>4733</arrival>
+          <arrival>4724</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
@@ -278,32 +273,32 @@
       <index>6</index>
       <driver>4</driver>
       <trailer>0</trailer>
-      <start>4859</start>
+      <start>4862</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>121</point>
-          <arrival>4943</arrival>
-          <Quantity>4103.520921047668</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>68</point>
-          <arrival>5008</arrival>
-          <Quantity>414.71780273437776</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>21</point>
-          <arrival>5052</arrival>
-          <Quantity>2644.57343686249</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>85</point>
-          <arrival>5099</arrival>
-          <Quantity>82.67626708984398</Quantity>
+          <arrival>4957</arrival>
+          <Quantity>2341.8734368624964</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>126</point>
-          <arrival>5131</arrival>
-          <Quantity>1754.51157226562</Quantity>
+          <arrival>5003</arrival>
+          <Quantity>1625.411572265629</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>101</point>
+          <arrival>5042</arrival>
+          <Quantity>1606.3046875</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>68</point>
+          <arrival>5079</arrival>
+          <Quantity>86.6178027343758</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>121</point>
+          <arrival>5113</arrival>
+          <Quantity>3339.792500637499</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
@@ -318,7 +313,7 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>7</point>
           <arrival>5472</arrival>
-          <Quantity>3902.684440040568</Quantity>
+          <Quantity>3036.0931348655813</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -326,52 +321,90 @@
       <index>7</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>5159</start>
+      <start>5186</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>5219</arrival>
+          <Quantity>-15228.562160356225</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>146</point>
-          <arrival>5331</arrival>
-          <Quantity>15278.376328125003</Quantity>
+          <arrival>5426</arrival>
+          <Quantity>15228.562160256224</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>5536</arrival>
-          <Quantity>-15278.376328125003</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>170</point>
-          <arrival>5723</arrival>
-          <Quantity>3501.907421875</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>130</point>
-          <arrival>5784</arrival>
-          <Quantity>623.9931861351761</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>30</point>
-          <arrival>5826</arrival>
-          <Quantity>5789.013183593737</Quantity>
+          <arrival>5631</arrival>
+          <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>125</point>
-          <arrival>6599</arrival>
-          <Quantity>745.01673828125</Quantity>
+          <arrival>6539</arrival>
+          <Quantity>735.1167382812502</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>73</point>
-          <arrival>6693</arrival>
-          <Quantity>6077.314941406247</Quantity>
+          <arrival>6633</arrival>
+          <Quantity>4633.6649414062595</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>173</point>
+          <arrival>6688</arrival>
+          <Quantity>971.5747073364475</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>177</point>
-          <arrival>6757</arrival>
+          <arrival>6742</arrival>
           <Quantity>4262.75452880859</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>30</point>
+          <arrival>6903</arrival>
+          <Quantity>5648.613183593736</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>170</point>
+          <arrival>6969</arrival>
+          <Quantity>4748.275900673713</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>8</index>
+      <driver>0</driver>
+      <trailer>1</trailer>
+      <start>5535</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>151</point>
+          <arrival>5590</arrival>
+          <Quantity>21191.4331999998</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>5690</arrival>
+          <Quantity>-19889.22885419659</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>174</point>
+          <arrival>5789</arrival>
+          <Quantity>7318.657568259274</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>24</point>
+          <arrival>5894</arrival>
+          <Quantity>14239.138085937517</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>6023</arrival>
+          <Quantity>-19504.135632324258</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>9</index>
       <driver>3</driver>
       <trailer>2</trailer>
       <start>5616</start>
@@ -379,45 +412,12 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>19</point>
           <arrival>5885</arrival>
-          <Quantity>8851.802415039054</Quantity>
+          <Quantity>8660.58241493908</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>94</point>
           <arrival>5969</arrival>
-          <Quantity>4498.1975849609225</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>9</index>
-      <driver>0</driver>
-      <trailer>1</trailer>
-      <start>5684</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>151</point>
-          <arrival>5739</arrival>
-          <Quantity>22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>5839</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>174</point>
-          <arrival>5938</arrival>
-          <Quantity>8833.761914062543</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>24</point>
-          <arrival>6043</arrival>
-          <Quantity>14026.238085937457</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>6172</arrival>
-          <Quantity>-18551.178320412597</Quantity>
+          <Quantity>4689.417584960924</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -425,32 +425,37 @@
       <index>10</index>
       <driver>6</driver>
       <trailer>0</trailer>
-      <start>5847</start>
+      <start>5659</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>5880</arrival>
-          <Quantity>-8670.720768165575</Quantity>
+          <arrival>5692</arrival>
+          <Quantity>-7804.129462990588</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>48</point>
+          <arrival>5819</arrival>
+          <Quantity>2222.537329201564</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>161</point>
-          <arrival>5998</arrival>
-          <Quantity>906.6802734375</Quantity>
+          <arrival>5858</arrival>
+          <Quantity>904.8802734375</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>150</point>
-          <arrival>6059</arrival>
-          <Quantity>664.6895636373415</Quantity>
+          <point>145</point>
+          <arrival>5924</arrival>
+          <Quantity>769.9134155273438</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>53</point>
-          <arrival>6107</arrival>
-          <Quantity>6887.765238608756</Quantity>
+          <point>120</point>
+          <arrival>5981</arrival>
+          <Quantity>4201.68405761719</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>102</point>
-          <arrival>6168</arrival>
-          <Quantity>540.8649243164037</Quantity>
+          <arrival>6072</arrival>
+          <Quantity>900.9849243164053</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -458,103 +463,85 @@
       <index>11</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>6731</start>
+      <start>9156</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>6764</arrival>
-          <Quantity>-13070.396992287495</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>6</point>
-          <arrival>6892</arrival>
-          <Quantity>12440.216992187496</Quantity>
+          <arrival>9189</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>3</point>
-          <arrival>7002</arrival>
-          <Quantity>630.18</Quantity>
+          <arrival>9272</arrival>
+          <Quantity>286.6000000000017</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>150</point>
+          <arrival>9344</arrival>
+          <Quantity>1.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>117</point>
+          <arrival>9379</arrival>
+          <Quantity>2795.8395507812506</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>58</point>
+          <arrival>9470</arrival>
+          <Quantity>429.9166113281235</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>169</point>
+          <arrival>9557</arrival>
+          <Quantity>102.07625488281404</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>31</point>
+          <arrival>9615</arrival>
+          <Quantity>5855.650195312497</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>37</point>
+          <arrival>9686</arrival>
+          <Quantity>2731.417387795318</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>26</point>
+          <arrival>9845</arrival>
+          <Quantity>1147.4999999999973</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>12</index>
-      <driver>5</driver>
-      <trailer>2</trailer>
-      <start>9271</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>9304</arrival>
-          <Quantity>-13350.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>26</point>
-          <arrival>9382</arrival>
-          <Quantity>1953.997756347655</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>117</point>
-          <arrival>9466</arrival>
-          <Quantity>1772.639550781248</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>58</point>
-          <arrival>9557</arrival>
-          <Quantity>412.4166113281235</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>36</point>
-          <arrival>9625</arrival>
-          <Quantity>2728.4889281225887</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>31</point>
-          <arrival>9714</arrival>
-          <Quantity>5870.250195312497</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>37</point>
-          <arrival>9785</arrival>
-          <Quantity>612.2069582078893</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>13</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>10056</start>
+      <start>10115</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>10089</arrival>
+          <arrival>10148</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>88</point>
-          <arrival>10201</arrival>
-          <Quantity>918.0351562500005</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>91</point>
-          <arrival>10245</arrival>
-          <Quantity>910.529565429687</Quantity>
+          <point>110</point>
+          <arrival>10255</arrival>
+          <Quantity>583.5385620117202</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>54</point>
-          <arrival>10299</arrival>
-          <Quantity>2334.045605368776</Quantity>
+          <arrival>10303</arrival>
+          <Quantity>2592.7663452148395</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>53</point>
+          <arrival>10337</arrival>
+          <Quantity>2615.950808402973</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>63</point>
-          <arrival>10341</arrival>
-          <Quantity>5690.309057717179</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>122</point>
-          <arrival>10408</arrival>
-          <Quantity>1153.5228515625015</Quantity>
+          <arrival>10390</arrival>
+          <Quantity>5150.370556640608</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>27</point>
@@ -564,45 +551,35 @@
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>14</index>
+      <index>13</index>
       <driver>6</driver>
       <trailer>0</trailer>
-      <start>10128</start>
+      <start>10218</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>10161</arrival>
-          <Quantity>-9000.0</Quantity>
+          <arrival>10251</arrival>
+          <Quantity>-8861.395996193754</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>79</point>
-          <arrival>10255</arrival>
-          <Quantity>979.1554199218763</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>105</point>
-          <arrival>10312</arrival>
-          <Quantity>690.8000000000053</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>110</point>
-          <arrival>10350</arrival>
-          <Quantity>577.7785620117195</Quantity>
+          <point>88</point>
+          <arrival>10363</arrival>
+          <Quantity>920.6351562500004</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>40</point>
-          <arrival>10390</arrival>
-          <Quantity>5900.3526025390565</Quantity>
+          <arrival>10423</arrival>
+          <Quantity>6945.705419921873</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>145</point>
-          <arrival>10461</arrival>
-          <Quantity>851.9134155273439</Quantity>
+          <point>79</point>
+          <arrival>10502</arrival>
+          <Quantity>995.0554199218761</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>15</index>
+      <index>14</index>
       <driver>1</driver>
       <trailer>1</trailer>
       <start>10419</start>
@@ -613,44 +590,82 @@
           <Quantity>13520.778320312496</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>123</point>
+          <arrival>10581</arrival>
+          <Quantity>751.1573120117193</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>84</point>
-          <arrival>10607</arrival>
-          <Quantity>5030.4000000001015</Quantity>
+          <arrival>10653</arrival>
+          <Quantity>5232.200000000037</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>10665</arrival>
+          <arrival>10711</arrival>
           <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>142</point>
-          <arrival>10847</arrival>
-          <Quantity>528.5984838867241</Quantity>
+          <arrival>10893</arrival>
+          <Quantity>550.1584838867188</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>44</point>
-          <arrival>10898</arrival>
-          <Quantity>19352.929687499985</Quantity>
+          <arrival>10944</arrival>
+          <Quantity>19453.329687499987</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>130</point>
-          <arrival>10963</arrival>
-          <Quantity>303.8244041968552</Quantity>
+          <arrival>11009</arrival>
+          <Quantity>934.1175903320312</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>170</point>
-          <arrival>11013</arrival>
-          <Quantity>2674.647424516434</Quantity>
+          <arrival>11059</arrival>
+          <Quantity>1795.3315212012858</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>11184</arrival>
-          <Quantity>-22860.0</Quantity>
+          <arrival>11230</arrival>
+          <Quantity>-16224.984157920095</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>46</point>
-          <arrival>11253</arrival>
-          <Quantity>16442.44687500003</Quantity>
+          <arrival>11299</arrival>
+          <Quantity>16352.046875000084</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>15</index>
+      <driver>5</driver>
+      <trailer>2</trailer>
+      <start>10639</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>10672</arrival>
+          <Quantity>-13286.184036042012</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>6</point>
+          <arrival>10800</arrival>
+          <Quantity>8233.076511330417</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>107</point>
+          <arrival>10866</arrival>
+          <Quantity>4784.582128906297</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>179</point>
+          <arrival>10932</arrival>
+          <Quantity>332.3413598632808</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>11013</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -658,71 +673,76 @@
       <index>16</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>10816</start>
+      <start>10778</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>10849</arrival>
-          <Quantity>-17586.470996093747</Quantity>
+          <arrival>10811</arrival>
+          <Quantity>-17566.970996093743</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>118</point>
-          <arrival>10924</arrival>
-          <Quantity>17586.470996093747</Quantity>
+          <arrival>10886</arrival>
+          <Quantity>17566.970996093747</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>10998</arrival>
+          <arrival>10960</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>74</point>
-          <arrival>11262</arrival>
-          <Quantity>25.520485351562343</Quantity>
+          <arrival>11224</arrival>
+          <Quantity>23.920485351562434</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>22</point>
-          <arrival>11467</arrival>
-          <Quantity>2660.0397216796882</Quantity>
+          <arrival>11429</arrival>
+          <Quantity>2655.5397216796882</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>16</point>
-          <arrival>12244</arrival>
-          <Quantity>1031.8053100585958</Quantity>
+          <arrival>12206</arrival>
+          <Quantity>965.0253100585894</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>94</point>
-          <arrival>12328</arrival>
-          <Quantity>16446.972532226573</Quantity>
+          <arrival>12290</arrival>
+          <Quantity>16224.952532226573</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>156</point>
-          <arrival>12427</arrival>
+          <arrival>12389</arrival>
           <Quantity>835.6619506835941</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>170</point>
+          <arrival>12506</arrival>
+          <Quantity>294.90000000000236</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>12658</arrival>
+          <arrival>12677</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>166</point>
-          <arrival>12754</arrival>
-          <Quantity>1771.3053222656317</Quantity>
+          <arrival>12773</arrival>
+          <Quantity>1844.505322265632</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>174</point>
-          <arrival>12795</arrival>
-          <Quantity>13099.717431640684</Quantity>
+          <arrival>12814</arrival>
+          <Quantity>14834.492431740648</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>25</point>
-          <arrival>12866</arrival>
-          <Quantity>6128.9772460936565</Quantity>
+          <arrival>12885</arrival>
+          <Quantity>4321.002245993717</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>12952</arrival>
+          <arrival>12971</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
@@ -731,42 +751,42 @@
       <index>17</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>11293</start>
+      <start>11347</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>11326</arrival>
-          <Quantity>-12892.608326516</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>131</point>
-          <arrival>11409</arrival>
+          <arrival>11400</arrival>
           <Quantity>1188.047021484369</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>109</point>
-          <arrival>11446</arrival>
-          <Quantity>598.6893298339847</Quantity>
+          <arrival>11437</arrival>
+          <Quantity>626.4693298339839</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>91</point>
+          <arrival>11526</arrival>
+          <Quantity>962.1295654296872</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>167</point>
+          <arrival>11575</arrival>
+          <Quantity>576.2328063964887</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>85</point>
+          <arrival>11608</arrival>
+          <Quantity>743.5362670898439</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>69</point>
-          <arrival>11525</arrival>
-          <Quantity>9194.385009765614</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>160</point>
-          <arrival>11588</arrival>
-          <Quantity>850.6269653320305</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>138</point>
-          <arrival>11662</arrival>
-          <Quantity>1060.8600000000001</Quantity>
+          <arrival>11658</arrival>
+          <Quantity>9253.585009765615</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>11718</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>11752</arrival>
+          <Quantity>-12925.0926636742</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -774,93 +794,141 @@
       <index>18</index>
       <driver>0</driver>
       <trailer>1</trailer>
-      <start>11472</start>
+      <start>11664</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>11505</arrival>
-          <Quantity>-16442.44687510003</Quantity>
+          <arrival>11697</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>178</point>
-          <arrival>11604</arrival>
-          <Quantity>1307.7695451171849</Quantity>
+          <arrival>11796</arrival>
+          <Quantity>1299.6</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>153</point>
-          <arrival>11681</arrival>
-          <Quantity>21552.230454982815</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>11813</arrival>
-          <Quantity>-19151.19999999975</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>151</point>
-          <arrival>11912</arrival>
-          <Quantity>19151.19999999975</Quantity>
+          <arrival>11873</arrival>
+          <Quantity>21560.399999999994</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>19</index>
-      <driver>1</driver>
-      <trailer>1</trailer>
-      <start>12065</start>
+      <driver>4</driver>
+      <trailer>0</trailer>
+      <start>11880</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>12098</arrival>
-          <Quantity>-22860.0</Quantity>
+          <arrival>11913</arrival>
+          <Quantity>-9000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>164</point>
-          <arrival>12241</arrival>
-          <Quantity>9223.893330078121</Quantity>
+          <point>138</point>
+          <arrival>11998</arrival>
+          <Quantity>735.7322321828324</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>41</point>
-          <arrival>12373</arrival>
-          <Quantity>4656.19431152344</Quantity>
+          <point>121</point>
+          <arrival>12079</arrival>
+          <Quantity>7726.660802485137</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>133</point>
-          <arrival>12521</arrival>
-          <Quantity>8610.074511718736</Quantity>
+          <point>160</point>
+          <arrival>12156</arrival>
+          <Quantity>537.6069653320328</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>12239</arrival>
+          <Quantity>-9000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>20</index>
-      <driver>4</driver>
-      <trailer>0</trailer>
-      <start>12398</start>
+      <driver>1</driver>
+      <trailer>1</trailer>
+      <start>12155</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>12431</arrival>
-          <Quantity>-9000.0</Quantity>
+          <arrival>12188</arrival>
+          <Quantity>-22507.65215332029</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>179</point>
-          <arrival>12547</arrival>
-          <Quantity>943.1807722219037</Quantity>
+          <point>164</point>
+          <arrival>12331</arrival>
+          <Quantity>9236.583330078121</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>121</point>
-          <arrival>12589</arrival>
-          <Quantity>8056.819227778091</Quantity>
+          <point>41</point>
+          <arrival>12463</arrival>
+          <Quantity>4660.99431152344</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>12705</arrival>
-          <Quantity>-9000.0</Quantity>
+          <point>133</point>
+          <arrival>12611</arrival>
+          <Quantity>8610.074511718736</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>21</index>
+      <driver>4</driver>
+      <trailer>0</trailer>
+      <start>13290</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>68</point>
+          <arrival>13376</arrival>
+          <Quantity>1116.08</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>90</point>
+          <arrival>13416</arrival>
+          <Quantity>1904.7090332031198</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>105</point>
+          <arrival>13461</arrival>
+          <Quantity>807.4000000000046</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>129</point>
+          <arrival>13491</arrival>
+          <Quantity>1528.0871582031214</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>136</point>
+          <arrival>13546</arrival>
+          <Quantity>1618.4614990234422</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>55</point>
+          <arrival>13607</arrival>
+          <Quantity>838.537878417968</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>83</point>
+          <arrival>13683</arrival>
+          <Quantity>556.7444311523477</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>3</point>
+          <arrival>13748</arrival>
+          <Quantity>629.98</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>13801</arrival>
+          <Quantity>-9000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>22</index>
       <driver>5</driver>
       <trailer>2</trailer>
       <start>13314</start>
@@ -888,12 +956,12 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>13721</arrival>
-          <Quantity>-12925.092663574205</Quantity>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>183</point>
           <arrival>13838</arrival>
-          <Quantity>8268.649292092181</Quantity>
+          <Quantity>8268.649292092208</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>43</point>
@@ -913,122 +981,69 @@
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>22</index>
-      <driver>4</driver>
-      <trailer>0</trailer>
-      <start>13449</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>90</point>
-          <arrival>13530</arrival>
-          <Quantity>1920.9090332031196</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>97</point>
-          <arrival>13601</arrival>
-          <Quantity>177.88189013671862</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>181</point>
-          <arrival>13660</arrival>
-          <Quantity>5129.116620893748</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>126</point>
-          <arrival>13731</arrival>
-          <Quantity>535.4000000000033</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>55</point>
-          <arrival>13826</arrival>
-          <Quantity>707.2178784179698</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>83</point>
-          <arrival>13902</arrival>
-          <Quantity>529.4745773484374</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>13980</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
       <index>23</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>13668</start>
+      <start>13687</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>96</point>
-          <arrival>13756</arrival>
-          <Quantity>14456.177401179819</Quantity>
+          <arrival>13775</arrival>
+          <Quantity>15341.60447891648</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>128</point>
-          <arrival>13879</arrival>
-          <Quantity>6543.822598820196</Quantity>
+          <arrival>13898</arrival>
+          <Quantity>5658.3955211835055</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>14067</arrival>
+          <arrival>14086</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>19</point>
-          <arrival>14372</arrival>
-          <Quantity>12992.90148711644</Quantity>
+          <arrival>14391</arrival>
+          <Quantity>13616.119894631243</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>176</point>
-          <arrival>15053</arrival>
-          <Quantity>5661.385937500009</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>146</point>
-          <arrival>15237</arrival>
-          <Quantity>1644.6199999999626</Quantity>
+          <arrival>15072</arrival>
+          <Quantity>5696.1859375000095</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>130</point>
-          <arrival>15314</arrival>
-          <Quantity>39.14000000000408</Quantity>
+          <arrival>15249</arrival>
+          <Quantity>30.440000000004034</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>170</point>
-          <arrival>15364</arrival>
-          <Quantity>661.9525754835672</Quantity>
+          <point>146</point>
+          <arrival>15297</arrival>
+          <Quantity>1657.2541678687448</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>15535</arrival>
+          <arrival>15502</arrival>
           <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>174</point>
-          <arrival>15634</arrival>
-          <Quantity>2354.9706541968535</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>4</point>
-          <arrival>15695</arrival>
-          <Quantity>18645.02934570316</Quantity>
+          <arrival>15601</arrival>
+          <Quantity>16603.820000100095</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>15795</arrival>
-          <Quantity>-21000.0</Quantity>
+          <arrival>15701</arrival>
+          <Quantity>-16603.820000200096</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>151</point>
-          <arrival>15894</arrival>
-          <Quantity>21000.000000000015</Quantity>
+          <arrival>15800</arrival>
+          <Quantity>21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>15994</arrival>
+          <arrival>15900</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
@@ -1037,22 +1052,37 @@
       <index>24</index>
       <driver>0</driver>
       <trailer>1</trailer>
-      <start>14509</start>
+      <start>14100</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>14542</arrival>
-          <Quantity>-19928.057277443746</Quantity>
+          <arrival>14133</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>100</point>
-          <arrival>14690</arrival>
-          <Quantity>16608.55904003908</Quantity>
+          <point>32</point>
+          <arrival>14261</arrival>
+          <Quantity>1829.232666015621</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>56</point>
-          <arrival>14761</arrival>
-          <Quantity>3689.3360839843685</Quantity>
+          <arrival>14329</arrival>
+          <Quantity>3680.636083984369</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>100</point>
+          <arrival>14386</arrival>
+          <Quantity>16617.39014243399</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>14531</arrival>
+          <Quantity>-22127.258892433983</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>151</point>
+          <arrival>14630</arrival>
+          <Quantity>20548.166799999963</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1060,27 +1090,42 @@
       <index>25</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>14520</start>
+      <start>14281</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>99</point>
-          <arrival>14602</arrival>
-          <Quantity>881.0000000000007</Quantity>
+          <point>122</point>
+          <arrival>14339</arrival>
+          <Quantity>1502.3228515624987</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>120</point>
-          <arrival>14667</arrival>
-          <Quantity>4587.98405761719</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>167</point>
-          <arrival>14741</arrival>
-          <Quantity>435.1439086914093</Quantity>
+          <point>53</point>
+          <arrival>14395</arrival>
+          <Quantity>4911.597997946885</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>62</point>
-          <arrival>14789</arrival>
+          <arrival>14455</arrival>
           <Quantity>6936.079150390618</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>14551</arrival>
+          <Quantity>-13350.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>20</point>
+          <arrival>14669</arrival>
+          <Quantity>11161.58719736553</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>2</point>
+          <arrival>14740</arrival>
+          <Quantity>1128.8528027344564</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>99</point>
+          <arrival>14797</arrival>
+          <Quantity>1059.5600000000004</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1093,47 +1138,47 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>140</point>
           <arrival>14865</arrival>
-          <Quantity>3947.800488281258</Quantity>
+          <Quantity>4444.625488281232</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>121</point>
           <arrival>14931</arrival>
-          <Quantity>1562.9216675804928</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>93</point>
-          <arrival>14994</arrival>
-          <Quantity>531.7259985351575</Quantity>
+          <Quantity>2656.808513283616</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>39</point>
-          <arrival>15025</arrival>
-          <Quantity>675.9471581030994</Quantity>
+          <arrival>14995</arrival>
+          <Quantity>559.5799999999999</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>93</point>
+          <arrival>15028</arrival>
+          <Quantity>663.6859985351551</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>101</point>
-          <arrival>15062</arrival>
-          <Quantity>2281.6046875</Quantity>
+          <arrival>15066</arrival>
+          <Quantity>675.3000000000002</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>15151</arrival>
+          <arrival>15155</arrival>
           <Quantity>-9000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>7</point>
-          <arrival>15341</arrival>
-          <Quantity>2623.815559959414</Quantity>
+          <point>42</point>
+          <arrival>15345</arrival>
+          <Quantity>4603.728430175755</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>147</point>
-          <arrival>15399</arrival>
-          <Quantity>926.2847045898438</Quantity>
+          <arrival>15487</arrival>
+          <Quantity>814.2647045898486</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>42</point>
-          <arrival>15541</arrival>
-          <Quantity>5449.899735450737</Quantity>
+          <point>7</point>
+          <arrival>15542</arrival>
+          <Quantity>3582.006865134399</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1141,42 +1186,47 @@
       <index>27</index>
       <driver>1</driver>
       <trailer>1</trailer>
-      <start>14965</start>
+      <start>14897</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>14998</arrival>
-          <Quantity>-22860.0</Quantity>
+          <arrival>14930</arrival>
+          <Quantity>-20548.16679999997</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>32</point>
-          <arrival>15126</arrival>
-          <Quantity>1923.032666015622</Quantity>
+          <point>149</point>
+          <arrival>15096</arrival>
+          <Quantity>810.5033447265612</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>37</point>
-          <arrival>15213</arrival>
-          <Quantity>4577.391019430351</Quantity>
+          <arrival>15153</arrival>
+          <Quantity>2443.880589842922</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>132</point>
-          <arrival>15307</arrival>
+          <arrival>15247</arrival>
           <Quantity>306.7390332031239</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>59</point>
-          <arrival>15363</arrival>
-          <Quantity>649.9263183593706</Quantity>
+          <arrival>15303</arrival>
+          <Quantity>641.9263183593706</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>49</point>
-          <arrival>15427</arrival>
-          <Quantity>7259.479931640628</Quantity>
+          <arrival>15367</arrival>
+          <Quantity>5913.279931540579</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>128</point>
-          <arrival>15510</arrival>
-          <Quantity>8143.4310314509075</Quantity>
+          <arrival>15450</arrival>
+          <Quantity>8715.581854104788</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>36</point>
+          <arrival>15541</arrival>
+          <Quantity>4028.08892822266</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1194,7 +1244,7 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>47</point>
           <arrival>15976</arrival>
-          <Quantity>7100.90995493397</Quantity>
+          <Quantity>7843.5</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>52</point>
@@ -1209,7 +1259,7 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>16253</arrival>
-          <Quantity>-17792.109955033957</Quantity>
+          <Quantity>-18534.69999999999</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1217,62 +1267,42 @@
       <index>29</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>16170</start>
+      <start>16188</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>16203</arrival>
-          <Quantity>-12387.80063124998</Quantity>
+          <arrival>16221</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>123</point>
-          <arrival>16302</arrival>
-          <Quantity>971.157312011719</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>81</point>
-          <arrival>16368</arrival>
-          <Quantity>999.5400000000002</Quantity>
+          <point>67</point>
+          <arrival>16355</arrival>
+          <Quantity>1612.799999999992</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>33</point>
-          <arrival>16425</arrival>
+          <arrival>16422</arrival>
           <Quantity>2566.1403808593677</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>81</point>
+          <arrival>16471</arrival>
+          <Quantity>999.5400000000002</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>181</point>
+          <arrival>16562</arrival>
+          <Quantity>4785.386621093734</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>80</point>
-          <arrival>16498</arrival>
+          <arrival>16649</arrival>
           <Quantity>2656.5999999999995</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>148</point>
-          <arrival>16537</arrival>
-          <Quantity>910.2566894531246</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>48</point>
-          <arrival>16595</arrival>
-          <Quantity>2349.2</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>115</point>
-          <arrival>16654</arrival>
-          <Quantity>996.1172718749989</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>159</point>
-          <arrival>16703</arrival>
-          <Quantity>825.8818603515589</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>3</point>
-          <arrival>16777</arrival>
-          <Quantity>622.7000000000011</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>16830</arrival>
-          <Quantity>-12916.985871682036</Quantity>
+          <arrival>16726</arrival>
+          <Quantity>-12620.467002053092</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1280,47 +1310,52 @@
       <index>30</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>17610</start>
+      <start>17742</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>102</point>
-          <arrival>17680</arrival>
-          <Quantity>937.92</Quantity>
+          <point>138</point>
+          <arrival>17791</arrival>
+          <Quantity>541.7675892945299</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>85</point>
-          <arrival>17741</arrival>
-          <Quantity>763.26</Quantity>
+          <point>185</point>
+          <arrival>17827</arrival>
+          <Quantity>531.46</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>148</point>
+          <arrival>17909</arrival>
+          <Quantity>938.9566894531246</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>159</point>
+          <arrival>17952</arrival>
+          <Quantity>889.1359226218847</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>115</point>
+          <arrival>18000</arrival>
+          <Quantity>1036.117271874999</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>58</point>
-          <arrival>17804</arrival>
+          <arrival>18061</arrival>
           <Quantity>1058.66</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>114</point>
-          <arrival>17850</arrival>
-          <Quantity>5620.199999999998</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>149</point>
-          <arrival>17941</arrival>
-          <Quantity>885.5033447265613</Quantity>
+          <arrival>18107</arrival>
+          <Quantity>5695.399999999999</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>113</point>
-          <arrival>18007</arrival>
-          <Quantity>2650.9025268554688</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>185</point>
-          <arrival>18115</arrival>
-          <Quantity>1000.5400000000001</Quantity>
+          <arrival>18177</arrival>
+          <Quantity>2658.502526855469</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>18177</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>18286</arrival>
+          <Quantity>-11776.373820900788</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1328,85 +1363,100 @@
       <index>31</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>19050</start>
+      <start>19053</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>158</point>
-          <arrival>19076</arrival>
+          <arrival>19079</arrival>
           <Quantity>1060.26</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>60</point>
-          <arrival>19200</arrival>
+          <arrival>19203</arrival>
           <Quantity>6978.825</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>182</point>
-          <arrival>19253</arrival>
+          <arrival>19256</arrival>
           <Quantity>1057.8600000000001</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>141</point>
-          <arrival>19309</arrival>
+          <arrival>19312</arrival>
           <Quantity>1750.1000000000072</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>119</point>
-          <arrival>19373</arrival>
+          <arrival>19376</arrival>
           <Quantity>929.3288208007817</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>19489</arrival>
-          <Quantity>-11776.373820800787</Quantity>
+          <arrival>19492</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>171</point>
-          <arrival>19615</arrival>
-          <Quantity>6601.15</Quantity>
+          <arrival>19618</arrival>
+          <Quantity>5218.551499435307</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>76</point>
+          <arrival>19671</arrival>
+          <Quantity>3965.596132400555</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>35</point>
-          <arrival>19678</arrival>
-          <Quantity>3201.8500000999775</Quantity>
+          <arrival>19731</arrival>
+          <Quantity>4165.852368164065</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>69</point>
-          <arrival>19733</arrival>
-          <Quantity>3547.0000000000036</Quantity>
+          <point>1</point>
+          <arrival>19831</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>32</index>
-      <driver>3</driver>
-      <trailer>2</trailer>
-      <start>20142</start>
+      <driver>6</driver>
+      <trailer>0</trailer>
+      <start>20009</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>20175</arrival>
-          <Quantity>-11898.80638447728</Quantity>
+          <arrival>20042</arrival>
+          <Quantity>-9000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>106</point>
-          <arrival>20286</arrival>
-          <Quantity>6647.64296875</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>2</point>
-          <arrival>20342</arrival>
-          <Quantity>2186.745739846023</Quantity>
+          <point>179</point>
+          <arrival>20158</arrival>
+          <Quantity>999.94</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>163</point>
-          <arrival>20401</arrival>
-          <Quantity>719.6176757812502</Quantity>
+          <arrival>20209</arrival>
+          <Quantity>716.0176757812503</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>23</point>
-          <arrival>20459</arrival>
-          <Quantity>2344.8</Quantity>
+          <point>126</point>
+          <arrival>20251</arrival>
+          <Quantity>1427.4621264648067</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>21</point>
+          <arrival>20282</arrival>
+          <Quantity>4404.313815809309</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>99</point>
+          <arrival>20350</arrival>
+          <Quantity>344.04000000000997</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>27</point>
+          <arrival>20425</arrival>
+          <Quantity>1108.2263819446343</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1414,37 +1464,75 @@
       <index>33</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>20250</start>
+      <start>20040</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>19</point>
-          <arrival>20519</arrival>
-          <Quantity>9250.551245117196</Quantity>
+          <arrival>20309</arrival>
+          <Quantity>8709.511245117188</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>72</point>
-          <arrival>20662</arrival>
-          <Quantity>2478.548754882806</Quantity>
+          <arrival>20452</arrival>
+          <Quantity>2462.548754882806</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>125</point>
-          <arrival>21511</arrival>
-          <Quantity>442.80000000000166</Quantity>
+          <arrival>21301</arrival>
+          <Quantity>999.84</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>30</point>
-          <arrival>21671</arrival>
+          <arrival>21461</arrival>
           <Quantity>8828.1</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>21853</arrival>
+          <arrival>21643</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>34</index>
+      <driver>3</driver>
+      <trailer>2</trailer>
+      <start>20174</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>184</point>
+          <arrival>20236</arrival>
+          <Quantity>939.02</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>110</point>
+          <arrival>20338</arrival>
+          <Quantity>476.17200144137496</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>106</point>
+          <arrival>20374</arrival>
+          <Quantity>6657.342968750001</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>69</point>
+          <arrival>20428</arrival>
+          <Quantity>2247.765029808623</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>23</point>
+          <arrival>20498</arrival>
+          <Quantity>2355.3</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>108</point>
+          <arrival>20583</arrival>
+          <Quantity>674.4000000000069</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>35</index>
       <driver>1</driver>
       <trailer>1</trailer>
       <start>20525</start>
@@ -1452,65 +1540,22 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>174</point>
           <arrival>20580</arrival>
-          <Quantity>6915.000000099997</Quantity>
+          <Quantity>7127.90000000006</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>24</point>
           <arrival>20685</arrival>
-          <Quantity>15945.0</Quantity>
+          <Quantity>15732.09999999994</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>20814</arrival>
-          <Quantity>-17430.876732416516</Quantity>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>153</point>
           <arrival>20949</arrival>
-          <Quantity>17430.876732416516</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>21081</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>35</index>
-      <driver>6</driver>
-      <trailer>0</trailer>
-      <start>21240</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>21273</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>21</point>
-          <arrival>21404</arrival>
-          <Quantity>4255.879765625016</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>68</point>
-          <arrival>21464</arrival>
-          <Quantity>1116.38</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>38</point>
-          <arrival>21506</arrival>
-          <Quantity>3627.740234375002</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>21605</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>20</point>
-          <arrival>21723</arrival>
-          <Quantity>9000.000000099986</Quantity>
+          <Quantity>18111.354370216584</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1518,36 +1563,26 @@
       <index>36</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>21386</start>
+      <start>21334</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>21419</arrival>
+          <arrival>21367</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>110</point>
-          <arrival>21526</arrival>
-          <Quantity>666.4599999999998</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>107</point>
-          <arrival>21582</arrival>
-          <Quantity>5162.382128906296</Quantity>
+          <point>102</point>
+          <arrival>21476</arrival>
+          <Quantity>740.4799999999998</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>6</point>
-          <arrival>21632</arrival>
-          <Quantity>6563.557871193696</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>138</point>
-          <arrival>21747</arrival>
-          <Quantity>957.6000000000067</Quantity>
+          <arrival>21533</arrival>
+          <Quantity>12609.520000100021</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>21803</arrival>
+          <arrival>21659</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
@@ -1556,32 +1591,32 @@
       <index>37</index>
       <driver>0</driver>
       <trailer>1</trailer>
-      <start>21476</start>
+      <start>21467</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>21500</arrival>
+          <Quantity>-18111.354370216584</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>70</point>
-          <arrival>21539</arrival>
-          <Quantity>17722.643749999967</Quantity>
+          <arrival>21599</arrival>
+          <Quantity>17764.143749999967</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>21639</arrival>
-          <Quantity>-17722.64375009997</Quantity>
+          <arrival>21699</arrival>
+          <Quantity>-13693.145130458384</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>40</point>
-          <arrival>21754</arrival>
-          <Quantity>2017.152817282913</Quantity>
+          <point>96</point>
+          <arrival>21828</arrival>
+          <Quantity>3383.156458583442</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>153</point>
-          <arrival>21821</arrival>
-          <Quantity>16859.467812699902</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>14</point>
-          <arrival>21915</arrival>
-          <Quantity>3983.37937011719</Quantity>
+          <point>45</point>
+          <arrival>21889</arrival>
+          <Quantity>15405.844921774968</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1589,37 +1624,47 @@
       <index>38</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>21930</start>
+      <start>21955</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>167</point>
-          <arrival>22025</arrival>
-          <Quantity>2788.65</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>97</point>
-          <arrival>22078</arrival>
-          <Quantity>962.668</Quantity>
+          <arrival>22050</arrival>
+          <Quantity>2647.5611022949206</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>100</point>
-          <arrival>22127</arrival>
-          <Quantity>7911.8972099608945</Quantity>
+          <arrival>22097</arrival>
+          <Quantity>7763.466107565979</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>97</point>
+          <arrival>22177</arrival>
+          <Quantity>962.668</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>119</point>
+          <arrival>22227</arrival>
+          <Quantity>82.40000000000009</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>98</point>
-          <arrival>22257</arrival>
-          <Quantity>979.390551757811</Quantity>
+          <arrival>22311</arrival>
+          <Quantity>981.7905517578109</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>86</point>
-          <arrival>22321</arrival>
+          <arrival>22375</arrival>
           <Quantity>707.3942382812512</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>3</point>
+          <arrival>22484</arrival>
+          <Quantity>204.7200000000032</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>22446</arrival>
-          <Quantity>-8672.903430275692</Quantity>
+          <arrival>22537</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1627,118 +1672,42 @@
       <index>39</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>22550</start>
+      <start>22357</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>5</point>
-          <arrival>22692</arrival>
-          <Quantity>2152.401416015617</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>74</point>
-          <arrival>22814</arrival>
-          <Quantity>2718.892</Quantity>
+          <point>146</point>
+          <arrival>22529</arrival>
+          <Quantity>11796.793854980515</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>82</point>
-          <arrival>22859</arrival>
-          <Quantity>2499.4504150390567</Quantity>
+          <arrival>22679</arrival>
+          <Quantity>2483.650415039057</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>146</point>
-          <arrival>22979</arrival>
-          <Quantity>12859.758352050743</Quantity>
+          <point>74</point>
+          <arrival>22709</arrival>
+          <Quantity>2719.5919999999996</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>5</point>
+          <arrival>22846</arrival>
+          <Quantity>2160.001416015617</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>23184</arrival>
-          <Quantity>-20230.50218310543</Quantity>
+          <arrival>23005</arrival>
+          <Quantity>-19160.037686035186</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>134</point>
-          <arrival>23255</arrival>
-          <Quantity>7883.499999999969</Quantity>
+          <arrival>23076</arrival>
+          <Quantity>7881.699999999968</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>40</index>
-      <driver>6</driver>
-      <trailer>0</trailer>
-      <start>22938</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>22971</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>84</point>
-          <arrival>23044</arrival>
-          <Quantity>5862.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>26</point>
-          <arrival>23108</arrival>
-          <Quantity>2351.8999999999996</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>23157</arrival>
-          <Quantity>-8213.900000099999</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>41</index>
-      <driver>5</driver>
-      <trailer>2</trailer>
-      <start>23400</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>66</point>
-          <arrival>23460</arrival>
-          <Quantity>886.792016601561</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>50</point>
-          <arrival>23596</arrival>
-          <Quantity>944.0348754882828</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>42</point>
-          <arrival>23631</arrival>
-          <Quantity>987.4999999999709</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>95</point>
-          <arrival>23686</arrival>
-          <Quantity>340.3999999999983</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>152</point>
-          <arrival>23814</arrival>
-          <Quantity>2529.1765380859397</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>7</point>
-          <arrival>23902</arrival>
-          <Quantity>2450.299999999961</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>3</point>
-          <arrival>24071</arrival>
-          <Quantity>534.700000000004</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>24124</arrival>
-          <Quantity>-13350.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>42</index>
       <driver>1</driver>
       <trailer>1</trailer>
       <start>23648</start>
@@ -1749,29 +1718,29 @@
           <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>46</point>
-          <arrival>23750</arrival>
-          <Quantity>15433.999999999935</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>23819</arrival>
-          <Quantity>-15434.000000099939</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>71</point>
-          <arrival>23973</arrival>
-          <Quantity>17676.08198242186</Quantity>
+          <arrival>23835</arrival>
+          <Quantity>16729.722412309355</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>168</point>
-          <arrival>24054</arrival>
-          <Quantity>1417.568017678117</Quantity>
+          <arrival>23916</arrival>
+          <Quantity>1844.077587890617</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>51</point>
-          <arrival>24163</arrival>
-          <Quantity>3766.350000000014</Quantity>
+          <arrival>24025</arrival>
+          <Quantity>4286.19999990004</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>24125</arrival>
+          <Quantity>-16960.000000100037</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>46</point>
+          <arrival>24194</arrival>
+          <Quantity>16960.000000000004</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
@@ -1781,7 +1750,7 @@
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>43</index>
+      <index>41</index>
       <driver>2</driver>
       <trailer>3</trailer>
       <start>24023</start>
@@ -1789,47 +1758,153 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>10</point>
           <arrival>24120</arrival>
-          <Quantity>12005.999999999998</Quantity>
+          <Quantity>13118.299999900046</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>24278</arrival>
-          <Quantity>-15742.570654296744</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>4</point>
-          <arrival>24377</arrival>
-          <Quantity>14205.270654296772</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>166</point>
-          <arrival>24449</arrival>
-          <Quantity>2647.8</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>24514</arrival>
           <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>178</point>
-          <arrival>24613</arrival>
-          <Quantity>2184.00000000002</Quantity>
+          <point>25</point>
+          <arrival>24379</arrival>
+          <Quantity>6274.67236338128</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>155</point>
-          <arrival>24700</arrival>
-          <Quantity>12647.927636718696</Quantity>
+          <arrival>24475</arrival>
+          <Quantity>12557.927636718696</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>164</point>
-          <arrival>24770</arrival>
-          <Quantity>2019.9599999999627</Quantity>
+          <point>178</point>
+          <arrival>24591</arrival>
+          <Quantity>2167.4000000000187</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>25</point>
-          <arrival>24863</arrival>
-          <Quantity>4148.112363281351</Quantity>
+          <point>1</point>
+          <arrival>24660</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>84</point>
+          <arrival>24733</arrival>
+          <Quantity>4649.819999999978</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>4</point>
+          <arrival>24819</arrival>
+          <Quantity>6086.679999900167</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>174</point>
+          <arrival>24880</arrival>
+          <Quantity>7617.0999999998385</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>166</point>
+          <arrival>24952</arrival>
+          <Quantity>2646.4</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>25017</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>42</index>
+      <driver>6</driver>
+      <trailer>0</trailer>
+      <start>24122</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>24155</arrival>
+          <Quantity>-9000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>83</point>
+          <arrival>24270</arrival>
+          <Quantity>259.8068920898438</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>38</point>
+          <arrival>24368</arrival>
+          <Quantity>3771.6402343749996</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>126</point>
+          <arrival>24428</arrival>
+          <Quantity>1581.837873535188</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>145</point>
+          <arrival>24466</arrival>
+          <Quantity>484.0000000000008</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>68</point>
+          <arrival>24517</arrival>
+          <Quantity>457.40000000000236</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>62</point>
+          <arrival>24554</arrival>
+          <Quantity>408.5749999999571</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>150</point>
+          <arrival>24605</arrival>
+          <Quantity>226.43999999999926</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>26</point>
+          <arrival>24685</arrival>
+          <Quantity>1810.300000000001</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>43</index>
+      <driver>5</driver>
+      <trailer>2</trailer>
+      <start>24822</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>66</point>
+          <arrival>24882</arrival>
+          <Quantity>892.6920166015611</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>50</point>
+          <arrival>25018</arrival>
+          <Quantity>965.3348754882832</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>42</point>
+          <arrival>25053</arrival>
+          <Quantity>5947.996569824254</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>95</point>
+          <arrival>25108</arrival>
+          <Quantity>340.3999999999983</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>152</point>
+          <arrival>25236</arrival>
+          <Quantity>2570.07653808594</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>7</point>
+          <arrival>25324</arrival>
+          <Quantity>2633.499999999958</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>25498</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1837,57 +1912,52 @@
       <index>44</index>
       <driver>6</driver>
       <trailer>0</trailer>
-      <start>24130</start>
+      <start>25832</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>83</point>
-          <arrival>24210</arrival>
-          <Quantity>279.87674589375456</Quantity>
+          <point>1</point>
+          <arrival>25865</arrival>
+          <Quantity>-9000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>79</point>
-          <arrival>24284</arrival>
-          <Quantity>552.8000000000011</Quantity>
+          <point>161</point>
+          <arrival>25983</arrival>
+          <Quantity>774.2000000000011</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>136</point>
-          <arrival>24321</arrival>
-          <Quantity>2183.261499023437</Quantity>
+          <point>116</point>
+          <arrival>26024</arrival>
+          <Quantity>3987.019433593753</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>127</point>
-          <arrival>24371</arrival>
-          <Quantity>772.5000000000014</Quantity>
+          <point>23</point>
+          <arrival>26083</arrival>
+          <Quantity>706.8999999999896</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>68</point>
-          <arrival>24426</arrival>
-          <Quantity>126.40000000000032</Quantity>
+          <point>91</point>
+          <arrival>26125</arrival>
+          <Quantity>658.959999999992</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>145</point>
-          <arrival>24476</arrival>
-          <Quantity>402.0000000000007</Quantity>
+          <point>160</point>
+          <arrival>26168</arrival>
+          <Quantity>940.52</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>126</point>
-          <arrival>24514</arrival>
-          <Quantity>2010.1000000000113</Quantity>
+          <point>185</point>
+          <arrival>26241</arrival>
+          <Quantity>1000.54</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>99</point>
-          <arrival>24567</arrival>
-          <Quantity>352.54000000000997</Quantity>
+          <point>138</point>
+          <arrival>26277</arrival>
+          <Quantity>931.8605665062496</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>102</point>
-          <arrival>24611</arrival>
-          <Quantity>157.18000000000131</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>27</point>
-          <arrival>24685</arrival>
-          <Quantity>2163.341754982782</Quantity>
+          <point>1</point>
+          <arrival>26333</arrival>
+          <Quantity>-8507.745937829684</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -1895,148 +1965,37 @@
       <index>45</index>
       <driver>0</driver>
       <trailer>1</trailer>
-      <start>24378</start>
+      <start>25854</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>151</point>
-          <arrival>24433</arrival>
-          <Quantity>22859.999999900003</Quantity>
+          <arrival>25909</arrival>
+          <Quantity>22860.00000010004</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>24533</arrival>
+          <arrival>26009</arrival>
           <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>96</point>
-          <arrival>24662</arrival>
-          <Quantity>7425.583536420027</Quantity>
+          <point>153</point>
+          <arrival>26144</arrival>
+          <Quantity>18459.2206298828</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>45</point>
-          <arrival>24723</arrival>
-          <Quantity>15434.416463679985</Quantity>
+          <point>14</point>
+          <arrival>26238</arrival>
+          <Quantity>4400.779370117189</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>26333</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>46</index>
-      <driver>6</driver>
-      <trailer>0</trailer>
-      <start>25717</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>25750</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>161</point>
-          <arrival>25868</arrival>
-          <Quantity>765.4000000000011</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>116</point>
-          <arrival>25909</arrival>
-          <Quantity>3735.080000100016</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>23</point>
-          <arrival>25968</arrival>
-          <Quantity>717.3999999999896</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>91</point>
-          <arrival>26010</arrival>
-          <Quantity>710.5599999999922</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>90</point>
-          <arrival>26054</arrival>
-          <Quantity>986.9000000000005</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>150</point>
-          <arrival>26091</arrival>
-          <Quantity>605.639999999998</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>105</point>
-          <arrival>26132</arrival>
-          <Quantity>531.6800000000268</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>138</point>
-          <arrival>26195</arrival>
-          <Quantity>272.9399999999573</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>108</point>
-          <arrival>26241</arrival>
-          <Quantity>674.4000000000069</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>26303</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>47</index>
-      <driver>2</driver>
-      <trailer>3</trailer>
-      <start>26181</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>26214</arrival>
-          <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>132</point>
-          <arrival>26408</arrival>
-          <Quantity>940.22</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>59</point>
-          <arrival>26464</arrival>
-          <Quantity>2641.9</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>169</point>
-          <arrival>26529</arrival>
-          <Quantity>1057.26</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>128</point>
-          <arrival>26588</arrival>
-          <Quantity>16360.62000000001</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>26776</arrival>
-          <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>40</point>
-          <arrival>26891</arrival>
-          <Quantity>4881.900000099908</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>57</point>
-          <arrival>26941</arrival>
-          <Quantity>16118.099999900063</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>27050</arrival>
-          <Quantity>-20300.87311475133</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>48</index>
       <driver>5</driver>
       <trailer>2</trailer>
       <start>26250</start>
@@ -2044,56 +2003,109 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>2</point>
           <arrival>26334</arrival>
-          <Quantity>6621.679260153975</Quantity>
+          <Quantity>6767.922151999518</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>54</point>
-          <arrival>26384</arrival>
-          <Quantity>1713.420739846063</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>117</point>
-          <arrival>26432</arrival>
-          <Quantity>2868.1</Quantity>
+          <point>69</point>
+          <arrival>26390</arrival>
+          <Quantity>4145.017367443494</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>80</point>
-          <arrival>26482</arrival>
-          <Quantity>2146.7999999999993</Quantity>
+          <arrival>26442</arrival>
+          <Quantity>1681.8204806569756</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>92</point>
+          <arrival>26556</arrival>
+          <Quantity>755.2400000000014</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>26559</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>26672</arrival>
+          <Quantity>-12210.372670798466</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>88</point>
-          <arrival>26671</arrival>
-          <Quantity>823.7800000000025</Quantity>
+          <arrival>26784</arrival>
+          <Quantity>649.7800000000011</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>181</point>
-          <arrival>26721</arrival>
-          <Quantity>12450.500000100012</Quantity>
+          <arrival>26834</arrival>
+          <Quantity>9459.550000000021</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>48</point>
+          <arrival>26914</arrival>
+          <Quantity>1470.8626707984395</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>3</point>
-          <arrival>26830</arrival>
-          <Quantity>75.72000000000116</Quantity>
+          <arrival>26994</arrival>
+          <Quantity>630.1800000000003</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>27047</arrival>
+          <Quantity>-10730.080000100008</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>49</index>
-      <driver>1</driver>
-      <trailer>1</trailer>
-      <start>26486</start>
+      <index>47</index>
+      <driver>2</driver>
+      <trailer>3</trailer>
+      <start>26254</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>26519</arrival>
-          <Quantity>-22158.316687111732</Quantity>
+          <point>59</point>
+          <arrival>26399</arrival>
+          <Quantity>2641.9</Quantity>
         </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>132</point>
+          <arrival>26455</arrival>
+          <Quantity>940.22</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>169</point>
+          <arrival>26530</arrival>
+          <Quantity>1057.26</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>128</point>
+          <arrival>26589</arrival>
+          <Quantity>16360.620000100003</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>26777</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>57</point>
+          <arrival>26891</arrival>
+          <Quantity>15490.599999900012</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>40</point>
+          <arrival>26956</arrival>
+          <Quantity>5509.400000100002</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>27056</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>48</index>
+      <driver>1</driver>
+      <trailer>1</trailer>
+      <start>26554</start>
+      <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>78</point>
           <arrival>26803</arrival>
@@ -2107,40 +2119,40 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>27143</arrival>
-          <Quantity>-22860.0</Quantity>
+          <Quantity>-22158.31668711175</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>50</index>
+      <index>49</index>
       <driver>6</driver>
       <trailer>0</trailer>
-      <start>30089</start>
+      <start>30059</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
+          <point>93</point>
+          <arrival>30146</arrival>
+          <Quantity>383.3000000000012</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>39</point>
-          <arrival>30178</arrival>
-          <Quantity>824.0528418969006</Quantity>
+          <arrival>30177</arrival>
+          <Quantity>940.4200000000001</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>121</point>
-          <arrival>30213</arrival>
-          <Quantity>5542.659999899982</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>129</point>
-          <arrival>30295</arrival>
-          <Quantity>2633.287158203116</Quantity>
+          <arrival>30212</arrival>
+          <Quantity>7184.02593772968</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>30371</arrival>
+          <arrival>30328</arrival>
           <Quantity>-9000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>51</index>
+      <index>50</index>
       <driver>2</driver>
       <trailer>3</trailer>
       <start>30120</start>
@@ -2148,47 +2160,60 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>73</point>
           <arrival>30369</arrival>
-          <Quantity>5164.200000000013</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>173</point>
-          <arrival>30424</arrival>
-          <Quantity>2080.374707336434</Quantity>
+          <Quantity>6607.85</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>125</point>
-          <arrival>30530</arrival>
-          <Quantity>1000.0399999999998</Quantity>
+          <arrival>30481</arrival>
+          <Quantity>452.90000000000157</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>19</point>
-          <arrival>30739</arrival>
-          <Quantity>12056.258407414922</Quantity>
+          <arrival>30690</arrival>
+          <Quantity>12098.240000000103</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>31637</arrival>
-          <Quantity>-21000.0</Quantity>
+          <arrival>31588</arrival>
+          <Quantity>-19158.99000010012</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>142</point>
-          <arrival>31819</arrival>
-          <Quantity>666.96</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>170</point>
-          <arrival>31853</arrival>
-          <Quantity>7312.4283520507215</Quantity>
+          <point>18</point>
+          <arrival>31781</arrival>
+          <Quantity>6884.963854980466</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>130</point>
-          <arrival>31914</arrival>
-          <Quantity>1057.5600000000004</Quantity>
+          <arrival>31836</arrival>
+          <Quantity>1057.56</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>146</point>
-          <arrival>31962</arrival>
-          <Quantity>11963.051647949247</Quantity>
+          <arrival>31884</arrival>
+          <Quantity>13057.476145019471</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>51</index>
+      <driver>5</driver>
+      <trailer>2</trailer>
+      <start>30570</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>142</point>
+          <arrival>30717</arrival>
+          <Quantity>622.6000000000051</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>170</point>
+          <arrival>30751</arrival>
+          <Quantity>8990.400000000001</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>16</point>
+          <arrival>30903</arrival>
+          <Quantity>1117.0800000000002</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -2196,247 +2221,196 @@
       <index>52</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>30150</start>
+      <start>31321</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>30183</arrival>
+          <arrival>31354</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>122</point>
-          <arrival>30284</arrival>
-          <Quantity>1780.1999999999964</Quantity>
+          <point>138</point>
+          <arrival>31439</arrival>
+          <Quantity>123.74638194462023</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>92</point>
-          <arrival>30379</arrival>
-          <Quantity>981.3644969702691</Quantity>
+          <point>55</point>
+          <arrival>31507</arrival>
+          <Quantity>756.6000000000023</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>127</point>
+          <arrival>31578</arrival>
+          <Quantity>1052.3000000000027</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>135</point>
+          <arrival>31661</arrival>
+          <Quantity>896.499999999997</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>52</point>
+          <arrival>31726</arrival>
+          <Quantity>6433.079999999987</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>58</point>
+          <arrival>31806</arrival>
+          <Quantity>924.200000000006</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>27</point>
+          <arrival>31906</arrival>
+          <Quantity>2325.3736180553788</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>81</point>
+          <arrival>31966</arrival>
+          <Quantity>838.2000000000016</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>32068</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>53</index>
-      <driver>5</driver>
-      <trailer>2</trailer>
-      <start>30600</start>
+      <driver>0</driver>
+      <trailer>1</trailer>
+      <start>31510</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>170</point>
-          <arrival>30751</arrival>
-          <Quantity>2764.171647949279</Quantity>
+          <point>174</point>
+          <arrival>31565</arrival>
+          <Quantity>5413.200000000586</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>18</point>
-          <arrival>30804</arrival>
-          <Quantity>6773.963854980469</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>16</point>
-          <arrival>30959</arrival>
-          <Quantity>1050.2999999999938</Quantity>
+          <point>151</point>
+          <arrival>31626</arrival>
+          <Quantity>17446.799999999414</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>31209</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>31726</arrival>
+          <Quantity>-22860.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>178</point>
+          <arrival>31825</arrival>
+          <Quantity>2118.5000000000036</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>175</point>
+          <arrival>31877</arrival>
+          <Quantity>1888.449279785098</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>139</point>
+          <arrival>31935</arrival>
+          <Quantity>1.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>151</point>
+          <arrival>32012</arrival>
+          <Quantity>18852.050720214917</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>54</index>
-      <driver>3</driver>
-      <trailer>2</trailer>
-      <start>31329</start>
+      <driver>2</driver>
+      <trailer>3</trailer>
+      <start>32724</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>179</point>
-          <arrival>31408</arrival>
-          <Quantity>984.6005876413783</Quantity>
+          <point>1</point>
+          <arrival>32757</arrival>
+          <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>160</point>
-          <arrival>31455</arrival>
-          <Quantity>797.9000000000003</Quantity>
+          <point>37</point>
+          <arrival>32928</arrival>
+          <Quantity>4597.499999999991</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>119</point>
-          <arrival>31529</arrival>
-          <Quantity>391.00000000000216</Quantity>
+          <point>31</point>
+          <arrival>32999</arrival>
+          <Quantity>6314.300000000019</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>135</point>
-          <arrival>31584</arrival>
-          <Quantity>895.399999999997</Quantity>
+          <point>49</point>
+          <arrival>33103</arrival>
+          <Quantity>6764.600000099999</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>52</point>
-          <arrival>31649</arrival>
-          <Quantity>7208.1999998999945</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>58</point>
-          <arrival>31729</arrival>
-          <Quantity>931.700000000006</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>67</point>
-          <arrival>31807</arrival>
-          <Quantity>1300.9994125586236</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>81</point>
-          <arrival>31888</arrival>
-          <Quantity>840.2000000000016</Quantity>
+          <point>36</point>
+          <arrival>33206</arrival>
+          <Quantity>3323.5999999999867</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>31990</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>33364</arrival>
+          <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>55</index>
-      <driver>0</driver>
-      <trailer>1</trailer>
-      <start>31385</start>
+      <driver>3</driver>
+      <trailer>2</trailer>
+      <start>32772</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>151</point>
-          <arrival>31440</arrival>
-          <Quantity>22860.00000009999</Quantity>
+          <point>33</point>
+          <arrival>32850</arrival>
+          <Quantity>1759.4999999999927</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>32</point>
+          <arrival>32894</arrival>
+          <Quantity>1649.699999999993</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>67</point>
+          <arrival>32942</arrival>
+          <Quantity>7111.958500464838</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>75</point>
+          <arrival>33021</arrival>
+          <Quantity>2169.91350097656</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>110</point>
+          <arrival>33058</arrival>
+          <Quantity>658.9279985586197</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>31540</arrival>
-          <Quantity>-17966.094188364383</Quantity>
+          <arrival>33135</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>178</point>
-          <arrival>31639</arrival>
-          <Quantity>1884.3764502842787</Quantity>
+          <point>6</point>
+          <arrival>33263</arrival>
+          <Quantity>11769.820480757051</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>175</point>
-          <arrival>31691</arrival>
-          <Quantity>5699.449279785159</Quantity>
+          <point>179</point>
+          <arrival>33341</arrival>
+          <Quantity>705.9000000000008</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>139</point>
-          <arrival>31749</arrival>
-          <Quantity>10382.26845819495</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>31852</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>174</point>
-          <arrival>31951</arrival>
-          <Quantity>13298.29999999777</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>151</point>
-          <arrival>32012</arrival>
-          <Quantity>9561.700000002242</Quantity>
+          <point>80</point>
+          <arrival>33377</arrival>
+          <Quantity>874.279519343012</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>56</index>
-      <driver>3</driver>
-      <trailer>2</trailer>
-      <start>32783</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>55</point>
-          <arrival>32849</arrival>
-          <Quantity>940.3200000000002</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>6</point>
-          <arrival>32943</arrival>
-          <Quantity>12182.26212870636</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>185</point>
-          <arrival>33059</arrival>
-          <Quantity>227.41787119361106</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>33121</arrival>
-          <Quantity>-13350.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>110</point>
-          <arrival>33228</arrival>
-          <Quantity>156.13999999999555</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>53</point>
-          <arrival>33272</arrival>
-          <Quantity>6037.60116764124</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>67</point>
-          <arrival>33346</arrival>
-          <Quantity>4568.500587441507</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>33</point>
-          <arrival>33413</arrival>
-          <Quantity>1818.8999999999915</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>27</point>
-          <arrival>33470</arrival>
-          <Quantity>768.8582450172289</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>57</index>
-      <driver>2</driver>
-      <trailer>3</trailer>
-      <start>32795</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>32828</arrival>
-          <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>37</point>
-          <arrival>32999</arrival>
-          <Quantity>4602.899999999991</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>31</point>
-          <arrival>33070</arrival>
-          <Quantity>6328.500000000018</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>49</point>
-          <arrival>33174</arrival>
-          <Quantity>5434.69999999995</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>36</point>
-          <arrival>33277</arrival>
-          <Quantity>4633.900000100058</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>33435</arrival>
-          <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>58</index>
       <driver>3</driver>
       <trailer>2</trailer>
       <start>34200</start>
@@ -2449,42 +2423,42 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>63</point>
           <arrival>34354</arrival>
-          <Quantity>6435.7864989234295</Quantity>
+          <Quantity>6975.725</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>75</point>
-          <arrival>34413</arrival>
-          <Quantity>2211.31350097656</Quantity>
+          <point>54</point>
+          <arrival>34440</arrival>
+          <Quantity>2154.8999999999974</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>140</point>
-          <arrival>34470</arrival>
-          <Quantity>4702.9</Quantity>
+          <arrival>34502</arrival>
+          <Quantity>4219.3750000000255</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>34559</arrival>
+          <arrival>34591</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>20</point>
-          <arrival>34677</arrival>
-          <Quantity>12791.900000099948</Quantity>
+          <point>150</point>
+          <arrival>34704</arrival>
+          <Quantity>1057.0600000000004</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>137</point>
-          <arrival>34781</arrival>
-          <Quantity>558.0999999999958</Quantity>
+          <point>20</point>
+          <arrival>34743</arrival>
+          <Quantity>12292.939999900089</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>34837</arrival>
+          <arrival>34856</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>59</index>
+      <index>57</index>
       <driver>1</driver>
       <trailer>1</trailer>
       <start>35025</start>
@@ -2495,24 +2469,24 @@
           <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>153</point>
-          <arrival>35193</arrival>
-          <Quantity>22859.99999999998</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>35325</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>44</point>
-          <arrival>35529</arrival>
-          <Quantity>15601.000000100004</Quantity>
+          <arrival>35262</arrival>
+          <Quantity>18667.000000099943</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>30</point>
-          <arrival>35601</arrival>
-          <Quantity>7258.999999999996</Quantity>
+          <arrival>35334</arrival>
+          <Quantity>4193.000000000058</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>35516</arrival>
+          <Quantity>-22860.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>153</point>
+          <arrival>35651</arrival>
+          <Quantity>22859.999999900036</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
@@ -2522,118 +2496,70 @@
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>60</index>
+      <index>58</index>
       <driver>3</driver>
       <trailer>2</trailer>
-      <start>35643</start>
+      <start>35670</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
+          <point>138</point>
+          <arrival>35719</arrival>
+          <Quantity>905.853051549102</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>185</point>
-          <arrival>35699</arrival>
-          <Quantity>944.5821288063889</Quantity>
+          <arrival>35755</arrival>
+          <Quantity>632.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>3</point>
-          <arrival>35734</arrival>
-          <Quantity>630.1799999999997</Quantity>
+          <arrival>35790</arrival>
+          <Quantity>324.5200000000002</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>138</point>
-          <arrival>35776</arrival>
-          <Quantity>758.0999999999763</Quantity>
+          <point>123</point>
+          <arrival>35854</arrival>
+          <Quantity>1023.799999999994</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>102</point>
-          <arrival>35842</arrival>
-          <Quantity>943.42</Quantity>
+          <arrival>35895</arrival>
+          <Quantity>943.4199999999998</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>99</point>
-          <arrival>35888</arrival>
-          <Quantity>1055.16</Quantity>
+          <arrival>35941</arrival>
+          <Quantity>1055.1600000000003</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>13</point>
+          <arrival>35987</arrival>
+          <Quantity>2254.004345703117</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>69</point>
-          <arrival>35934</arrival>
-          <Quantity>3213.537871193679</Quantity>
+          <arrival>36026</arrival>
+          <Quantity>2730.642602847771</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>62</point>
-          <arrival>35982</arrival>
-          <Quantity>4861.999999999984</Quantity>
+          <point>117</point>
+          <arrival>36075</arrival>
+          <Quantity>2867.5000000000005</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>184</point>
-          <arrival>36091</arrival>
-          <Quantity>943.02</Quantity>
+          <point>137</point>
+          <arrival>36161</arrival>
+          <Quantity>613.0999999999954</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>36164</arrival>
-          <Quantity>-7271.780000100018</Quantity>
+          <arrival>36217</arrival>
+          <Quantity>-7603.400000100022</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>61</index>
-      <driver>4</driver>
-      <trailer>0</trailer>
-      <start>36330</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>178</point>
-          <arrival>36393</arrival>
-          <Quantity>1435.4235497157242</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>126</point>
-          <arrival>36465</arrival>
-          <Quantity>2357.0999999999995</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>115</point>
-          <arrival>36508</arrival>
-          <Quantity>1206.8824</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>21</point>
-          <arrival>36550</arrival>
-          <Quantity>3334.9340501842817</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>93</point>
-          <arrival>36608</arrival>
-          <Quantity>665.6599999999999</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>36696</arrival>
-          <Quantity>-9000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>80</point>
-          <arrival>36810</arrival>
-          <Quantity>812.4999999999754</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>121</point>
-          <arrival>36849</arrival>
-          <Quantity>7341.340000100026</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>159</point>
-          <arrival>36919</arrival>
-          <Quantity>213.67999999999836</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>83</point>
-          <arrival>37014</arrival>
-          <Quantity>632.4799999999996</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>62</index>
+      <index>59</index>
       <driver>5</driver>
       <trailer>2</trailer>
       <start>36335</start>
@@ -2651,12 +2577,12 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>109</point>
           <arrival>36487</arrival>
-          <Quantity>627.08</Quantity>
+          <Quantity>599.3000000000009</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>26</point>
           <arrival>36535</arrival>
-          <Quantity>1996.7000000000053</Quantity>
+          <Quantity>2356.1000000000013</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
@@ -2666,12 +2592,12 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>143</point>
           <arrival>36686</arrival>
-          <Quantity>4088.6922609422236</Quantity>
+          <Quantity>4088.6922609421727</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>183</point>
           <arrival>36760</arrival>
-          <Quantity>9261.3077391578</Quantity>
+          <Quantity>9261.307739157774</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
@@ -2679,24 +2605,82 @@
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>153</point>
-          <arrival>36997</arrival>
-          <Quantity>7197.999999899996</Quantity>
+          <point>53</point>
+          <arrival>36981</arrival>
+          <Quantity>6066.817599900141</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>114</point>
-          <arrival>37074</arrival>
-          <Quantity>6151.999999999959</Quantity>
+          <arrival>37058</arrival>
+          <Quantity>6076.799999999958</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>37208</arrival>
-          <Quantity>-13350.0</Quantity>
+          <point>115</point>
+          <arrival>37133</arrival>
+          <Quantity>1206.3824</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>63</index>
+      <index>60</index>
+      <driver>4</driver>
+      <trailer>0</trailer>
+      <start>36362</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>122</point>
+          <arrival>36420</arrival>
+          <Quantity>1691.1000000999848</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>90</point>
+          <arrival>36477</arrival>
+          <Quantity>1783.1000000000008</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>21</point>
+          <arrival>36525</arrival>
+          <Quantity>3478.799999999983</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>126</point>
+          <arrival>36571</arrival>
+          <Quantity>2047.000000000011</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>36669</arrival>
+          <Quantity>-9000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>79</point>
+          <arrival>36763</arrival>
+          <Quantity>993.2999999999977</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>105</point>
+          <arrival>36820</arrival>
+          <Quantity>855.8000000000172</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>121</point>
+          <arrival>36870</arrival>
+          <Quantity>5699.974062270324</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>159</point>
+          <arrival>36940</arrival>
+          <Quantity>818.4459377296726</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>83</point>
+          <arrival>37035</arrival>
+          <Quantity>632.4800000000002</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>61</index>
       <driver>1</driver>
       <trailer>1</trailer>
       <start>36497</start>
@@ -2709,17 +2693,17 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>134</point>
           <arrival>36577</arrival>
-          <Quantity>1611.399999899906</Quantity>
+          <Quantity>5472.19999999995</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>84</point>
           <arrival>36624</arrival>
-          <Quantity>4727.200000000055</Quantity>
+          <Quantity>3607.5800000000872</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>42</point>
           <arrival>36805</arrival>
-          <Quantity>6652.700000000063</Quantity>
+          <Quantity>4074.3000000000247</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>95</point>
@@ -2729,12 +2713,12 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>147</point>
           <arrival>36994</arrival>
-          <Quantity>828.1000000000049</Quantity>
+          <Quantity>940.1200000000001</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>7</point>
           <arrival>37049</arrival>
-          <Quantity>3641.099999999942</Quantity>
+          <Quantity>3366.2999999999465</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
@@ -2744,7 +2728,7 @@
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>64</index>
+      <index>62</index>
       <driver>2</driver>
       <trailer>3</trailer>
       <start>36922</start>
@@ -2752,7 +2736,7 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>24</point>
           <arrival>37007</arrival>
-          <Quantity>13267.900000000132</Quantity>
+          <Quantity>13267.90000000003</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>47</point>
@@ -2762,212 +2746,283 @@
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>37205</arrival>
-          <Quantity>-21000.0</Quantity>
+          <Quantity>-15651.400000099857</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>46</point>
           <arrival>37274</arrival>
-          <Quantity>17087.0</Quantity>
+          <Quantity>15651.399999999878</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>37343</arrival>
-          <Quantity>-17087.0000001</Quantity>
+          <Quantity>-21000.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>4</point>
           <arrival>37442</arrival>
-          <Quantity>16732.800000000425</Quantity>
+          <Quantity>21000.000000100066</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>63</index>
+      <driver>3</driver>
+      <trailer>2</trailer>
+      <start>40200</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>40233</arrival>
+          <Quantity>-13350.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>178</point>
+          <arrival>40332</arrival>
+          <Quantity>376.2000000000062</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>91</point>
+          <arrival>40390</arrival>
+          <Quantity>996.5399999999998</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>23</point>
+          <arrival>40432</arrival>
+          <Quantity>2344.8</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>162</point>
+          <arrival>40482</arrival>
+          <Quantity>9286.360000100016</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>110</point>
+          <arrival>40541</arrival>
+          <Quantity>346.0999999999999</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>64</index>
+      <driver>5</driver>
+      <trailer>2</trailer>
+      <start>40650</start>
+      <operations>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>40683</arrival>
+          <Quantity>-13350.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>80</point>
+          <arrival>40797</arrival>
+          <Quantity>2650.199999999999</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>107</point>
+          <arrival>40850</arrival>
+          <Quantity>9296.6</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>40964</arrival>
+          <Quantity>-11946.800000100013</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>88</point>
+          <arrival>41076</arrival>
+          <Quantity>942.1199999999999</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>181</point>
+          <arrival>41126</arrival>
+          <Quantity>11777.200000000008</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>3</point>
+          <arrival>41235</arrival>
+          <Quantity>630.6800000000003</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>41288</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>65</index>
-      <driver>3</driver>
-      <trailer>2</trailer>
-      <start>40270</start>
+      <driver>0</driver>
+      <trailer>1</trailer>
+      <start>41427</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>151</point>
-          <arrival>40325</arrival>
-          <Quantity>12899.700000100005</Quantity>
+          <point>19</point>
+          <arrival>41696</arrival>
+          <Quantity>11383.100000099985</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>166</point>
-          <arrival>40397</arrival>
-          <Quantity>450.29999999999745</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>40462</arrival>
-          <Quantity>-13350.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>110</point>
-          <arrival>40569</arrival>
-          <Quantity>668.3599999999999</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>23</point>
-          <arrival>40629</arrival>
-          <Quantity>2355.3</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>91</point>
-          <arrival>40671</arrival>
-          <Quantity>1000.3400000000001</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>162</point>
-          <arrival>40708</arrival>
-          <Quantity>8711.299999999996</Quantity>
+          <point>94</point>
+          <arrival>41780</arrival>
+          <Quantity>11476.90000000003</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>66</index>
-      <driver>0</driver>
-      <trailer>1</trailer>
-      <start>41430</start>
+      <driver>2</driver>
+      <trailer>3</trailer>
+      <start>41437</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>94</point>
-          <arrival>41672</arrival>
-          <Quantity>9309.680000099994</Quantity>
+          <point>1</point>
+          <arrival>41470</arrival>
+          <Quantity>-19737.200000000033</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>19</point>
-          <arrival>41762</arrival>
-          <Quantity>13550.320000000022</Quantity>
+          <point>174</point>
+          <arrival>41569</arrival>
+          <Quantity>17195.800000000003</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>166</point>
+          <arrival>41641</arrival>
+          <Quantity>2541.400000000001</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>41706</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>96</point>
+          <arrival>41835</arrival>
+          <Quantity>17714.4</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>178</point>
+          <arrival>41939</arrival>
+          <Quantity>2366.3999999999996</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>42008</arrival>
+          <Quantity>-20080.800000099982</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>52</point>
+          <arrival>42171</arrival>
+          <Quantity>7664.420000000075</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>155</point>
+          <arrival>42249</arrival>
+          <Quantity>6705.999999999958</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>164</point>
+          <arrival>42319</arrival>
+          <Quantity>6629.5799999999745</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>67</index>
-      <driver>1</driver>
-      <trailer>1</trailer>
-      <start>42090</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>42123</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>123</point>
-          <arrival>42222</arrival>
-          <Quantity>1070.399999999991</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>32</point>
-          <arrival>42287</arrival>
-          <Quantity>2383.599999999988</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>96</point>
-          <arrival>42335</arrival>
-          <Quantity>14584.399999900064</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>40</point>
-          <arrival>42416</arrival>
-          <Quantity>4821.600000000039</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>42516</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>68</index>
       <driver>5</driver>
       <trailer>2</trailer>
       <start>42090</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>42123</arrival>
-          <Quantity>-11190.104345802967</Quantity>
+          <point>27</point>
+          <arrival>42168</arrival>
+          <Quantity>1628.300000000001</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>13</point>
-          <arrival>42245</arrival>
-          <Quantity>2511.304345703119</Quantity>
+          <point>67</point>
+          <arrival>42239</arrival>
+          <Quantity>5703.641499535284</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>107</point>
-          <arrival>42288</arrival>
-          <Quantity>9293.5</Quantity>
+          <point>171</point>
+          <arrival>42304</arrival>
+          <Quantity>4948.198500564675</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>42402</arrival>
-          <Quantity>-13350.0</Quantity>
+          <point>92</point>
+          <arrival>42432</arrival>
+          <Quantity>1069.8600000000004</Quantity>
         </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>80</point>
-          <arrival>42516</arrival>
-          <Quantity>2649.6000000000004</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>159</point>
-          <arrival>42564</arrival>
-          <Quantity>939.7199999999999</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>6</point>
-          <arrival>42618</arrival>
-          <Quantity>9242.280000099965</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>3</point>
-          <arrival>42728</arrival>
-          <Quantity>518.400000000002</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
+      </operations>
+    </IRP_Roadef_Challenge_Shift_>
+    <IRP_Roadef_Challenge_Shift_>
+      <index>68</index>
+      <driver>1</driver>
+      <trailer>1</trailer>
+      <start>42178</start>
+      <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>42781</arrival>
-          <Quantity>-13350.0</Quantity>
+          <arrival>42211</arrival>
+          <Quantity>-22860.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>40</point>
+          <arrival>42326</arrival>
+          <Quantity>5141.499999900043</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>100</point>
+          <arrival>42407</arrival>
+          <Quantity>17718.5</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>42552</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>69</index>
-      <driver>2</driver>
-      <trailer>3</trailer>
-      <start>42634</start>
+      <driver>0</driver>
+      <trailer>1</trailer>
+      <start>42840</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
+          <point>51</point>
+          <arrival>42930</arrival>
+          <Quantity>4105.500000099975</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>60</point>
+          <arrival>43046</arrival>
+          <Quantity>6775.800000000018</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>11</point>
+          <arrival>43146</arrival>
+          <Quantity>11978.699999999972</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>42667</arrival>
-          <Quantity>-16732.800000000432</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>44</point>
-          <arrival>42871</arrival>
-          <Quantity>11492.15000010009</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>146</point>
-          <arrival>42953</arrival>
-          <Quantity>9507.849999999926</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>43158</arrival>
-          <Quantity>-21000.0</Quantity>
+          <arrival>43257</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>151</point>
-          <arrival>43257</arrival>
-          <Quantity>20999.9999999</Quantity>
+          <arrival>43356</arrival>
+          <Quantity>14888.309279587847</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>4</point>
+          <arrival>43416</arrival>
+          <Quantity>7971.69072031213</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>43357</arrival>
-          <Quantity>-18339.90000000254</Quantity>
+          <arrival>43516</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -2975,75 +3030,60 @@
       <index>70</index>
       <driver>0</driver>
       <trailer>1</trailer>
-      <start>42859</start>
+      <start>44453</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>51</point>
-          <arrival>42949</arrival>
-          <Quantity>4655.950000000002</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>60</point>
-          <arrival>43065</arrival>
-          <Quantity>6775.800000000018</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>11</point>
-          <arrival>43165</arrival>
-          <Quantity>11428.250000099888</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>43276</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>70</point>
-          <arrival>43375</arrival>
-          <Quantity>14181.30000000004</Quantity>
+          <point>151</point>
+          <arrival>44508</arrival>
+          <Quantity>15911.64000010008</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>25</point>
-          <arrival>43442</arrival>
-          <Quantity>6981.194999999998</Quantity>
+          <arrival>44579</arrival>
+          <Quantity>6948.360000000001</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>43528</arrival>
-          <Quantity>-21162.495000100054</Quantity>
+          <arrival>44665</arrival>
+          <Quantity>-22860.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>47</point>
+          <arrival>44787</arrival>
+          <Quantity>3065.8999999999523</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>153</point>
+          <arrival>44846</arrival>
+          <Quantity>19794.099999999962</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
       <index>71</index>
-      <driver>5</driver>
-      <trailer>2</trailer>
-      <start>43530</start>
+      <driver>1</driver>
+      <trailer>1</trailer>
+      <start>45054</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>27</point>
-          <arrival>43608</arrival>
-          <Quantity>2355.6000000000013</Quantity>
+          <point>1</point>
+          <arrival>45087</arrival>
+          <Quantity>-22361.900000099995</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>67</point>
-          <arrival>43679</arrival>
-          <Quantity>9312.2</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>138</point>
-          <arrival>43793</arrival>
-          <Quantity>1060.8600000000001</Quantity>
+          <point>128</point>
+          <arrival>45274</arrival>
+          <Quantity>22361.899999999998</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>43849</arrival>
-          <Quantity>-12728.660000099953</Quantity>
+          <arrival>45462</arrival>
+          <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>124</point>
-          <arrival>43954</arrival>
-          <Quantity>13348.962670898392</Quantity>
+          <point>57</point>
+          <arrival>45576</arrival>
+          <Quantity>22860.00000009997</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -3051,37 +3091,42 @@
       <index>72</index>
       <driver>0</driver>
       <trailer>1</trailer>
-      <start>44412</start>
+      <start>45852</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
-          <point>100</point>
-          <arrival>44524</arrival>
-          <Quantity>17712.9</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>164</point>
-          <arrival>44595</arrival>
-          <Quantity>5147.1000000000095</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>44719</arrival>
+          <arrival>45885</arrival>
           <Quantity>-22860.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>57</point>
-          <arrival>44833</arrival>
-          <Quantity>20624.200000099983</Quantity>
+          <point>70</point>
+          <arrival>45984</arrival>
+          <Quantity>15795.300000000047</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>14</point>
-          <arrival>44904</arrival>
-          <Quantity>2235.7999999999965</Quantity>
+          <point>4</point>
+          <arrival>46054</arrival>
+          <Quantity>3273.8092795880802</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>44999</arrival>
-          <Quantity>-22860.0</Quantity>
+          <arrival>46154</arrival>
+          <Quantity>-19069.10927968812</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>153</point>
+          <arrival>46289</arrival>
+          <Quantity>2655.5999999999767</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>45</point>
+          <arrival>46365</arrival>
+          <Quantity>11133.000000100035</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>24</point>
+          <arrival>46443</arrival>
+          <Quantity>9071.400000000052</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -3089,57 +3134,62 @@
       <index>73</index>
       <driver>2</driver>
       <trailer>3</trailer>
-      <start>44799</start>
+      <start>46325</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>46358</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>30</point>
+          <arrival>46559</arrival>
+          <Quantity>8826.999999999998</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>146</point>
+          <arrival>46616</arrival>
+          <Quantity>12173.000000099928</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>46821</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>175</point>
+          <arrival>46959</arrival>
+          <Quantity>4874.800000000041</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>14</point>
+          <arrival>47008</arrival>
+          <Quantity>2094.599999999995</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>139</point>
+          <arrival>47063</arrival>
+          <Quantity>14030.59999999999</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>47166</arrival>
+          <Quantity>-21000.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>174</point>
-          <arrival>44854</arrival>
-          <Quantity>15693.500000002587</Quantity>
+          <arrival>47280</arrival>
+          <Quantity>4718.40000000014</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>166</point>
-          <arrival>44926</arrival>
-          <Quantity>2646.3999999999996</Quantity>
+          <point>4</point>
+          <arrival>47341</arrival>
+          <Quantity>2217.600000000064</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>44991</arrival>
-          <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>178</point>
-          <arrival>45090</arrival>
-          <Quantity>2257.000000000009</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>114</point>
-          <arrival>45183</arrival>
-          <Quantity>2552.7999999999747</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>52</point>
-          <arrival>45260</arrival>
-          <Quantity>8463.300000100093</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>155</point>
-          <arrival>45338</arrival>
-          <Quantity>7726.899999999938</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>45481</arrival>
-          <Quantity>-21000.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>47</point>
-          <arrival>45603</arrival>
-          <Quantity>3459.899999999956</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>153</point>
-          <arrival>45662</arrival>
-          <Quantity>17540.10000000002</Quantity>
+          <point>151</point>
+          <arrival>47401</arrival>
+          <Quantity>14063.999999999702</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -3147,52 +3197,52 @@
       <index>74</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>44970</start>
+      <start>46410</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>45003</arrival>
-          <Quantity>-13348.962670898414</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>150</point>
-          <arrival>45116</arrival>
-          <Quantity>1059.8600000000001</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>58</point>
-          <arrival>45192</arrival>
-          <Quantity>910.2999999999943</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>181</point>
-          <arrival>45262</arrival>
-          <Quantity>10438.220000100038</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>88</point>
-          <arrival>45344</arrival>
-          <Quantity>941.6199999999999</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>45426</arrival>
+          <arrival>46443</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
+          <point>62</point>
+          <arrival>46560</arrival>
+          <Quantity>6979.225</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
           <point>69</point>
-          <arrival>45541</arrival>
-          <Quantity>8245.962128806288</Quantity>
+          <arrival>46608</arrival>
+          <Quantity>6370.774999900088</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>35</point>
-          <arrival>45596</arrival>
-          <Quantity>4045.9023680640857</Quantity>
+          <point>1</point>
+          <arrival>46702</arrival>
+          <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
-          <point>92</point>
-          <arrival>45722</arrival>
-          <Quantity>1058.1355030297323</Quantity>
+          <point>138</point>
+          <arrival>46787</arrival>
+          <Quantity>1048.7999999999665</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>58</point>
+          <arrival>46899</arrival>
+          <Quantity>985.0999999999926</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>6</point>
+          <arrival>46960</arrival>
+          <Quantity>11316.100000000033</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>1</point>
+          <arrival>47086</arrival>
+          <Quantity>-13350.0</Quantity>
+        </IRP_Roadef_Challenge_Operation_>
+        <IRP_Roadef_Challenge_Operation_>
+          <point>124</point>
+          <arrival>47191</arrival>
+          <Quantity>13350.000000100006</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
@@ -3200,98 +3250,37 @@
       <index>75</index>
       <driver>1</driver>
       <trailer>1</trailer>
-      <start>45186</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>128</point>
-          <arrival>45329</arrival>
-          <Quantity>22361.899999999994</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>76</index>
-      <driver>0</driver>
-      <trailer>1</trailer>
-      <start>45780</start>
-      <operations>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>45813</arrival>
-          <Quantity>-22361.90000009999</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>24</point>
-          <arrival>45941</arrival>
-          <Quantity>8592.899999999943</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>45</point>
-          <arrival>46020</arrival>
-          <Quantity>10957.928458195021</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>139</point>
-          <arrival>46120</arrival>
-          <Quantity>3309.1715418050353</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>1</point>
-          <arrival>46223</arrival>
-          <Quantity>-22860.0</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>4</point>
-          <arrival>46322</arrival>
-          <Quantity>10080.000000000291</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>174</point>
-          <arrival>46383</arrival>
-          <Quantity>2555.8000000000757</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-        <IRP_Roadef_Challenge_Operation_>
-          <point>151</point>
-          <arrival>46444</arrival>
-          <Quantity>10224.199999999688</Quantity>
-        </IRP_Roadef_Challenge_Operation_>
-      </operations>
-    </IRP_Roadef_Challenge_Shift_>
-    <IRP_Roadef_Challenge_Shift_>
-      <index>77</index>
-      <driver>1</driver>
-      <trailer>1</trailer>
       <start>46590</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>46623</arrival>
-          <Quantity>-22860.0</Quantity>
+          <Quantity>-21150.500000000036</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>134</point>
           <arrival>46694</arrival>
-          <Quantity>8045.60000010007</Quantity>
+          <Quantity>4186.600000000028</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>84</point>
           <arrival>46741</arrival>
-          <Quantity>3763.099999999942</Quantity>
+          <Quantity>5893.099999999997</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>118</point>
           <arrival>46797</arrival>
-          <Quantity>11051.299999999996</Quantity>
+          <Quantity>11070.799999999996</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
           <arrival>46871</arrival>
-          <Quantity>-22624.800000000047</Quantity>
+          <Quantity>-21512.500000099953</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>10</point>
           <arrival>47027</arrival>
-          <Quantity>13327.500000000002</Quantity>
+          <Quantity>12215.200000099954</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>133</point>
@@ -3301,30 +3290,30 @@
       </operations>
     </IRP_Roadef_Challenge_Shift_>
     <IRP_Roadef_Challenge_Shift_>
-      <index>78</index>
+      <index>76</index>
       <driver>5</driver>
       <trailer>2</trailer>
-      <start>49765</start>
+      <start>49778</start>
       <operations>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>49798</arrival>
+          <arrival>49811</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>46</point>
-          <arrival>49867</arrival>
-          <Quantity>13350.00000010006</Quantity>
+          <arrival>49880</arrival>
+          <Quantity>13349.999999999907</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>1</point>
-          <arrival>49936</arrival>
+          <arrival>49949</arrival>
           <Quantity>-13350.0</Quantity>
         </IRP_Roadef_Challenge_Operation_>
         <IRP_Roadef_Challenge_Operation_>
           <point>153</point>
-          <arrival>50071</arrival>
-          <Quantity>13350.000000000062</Quantity>
+          <arrival>50084</arrival>
+          <Quantity>13349.999999999949</Quantity>
         </IRP_Roadef_Challenge_Operation_>
       </operations>
     </IRP_Roadef_Challenge_Shift_>
