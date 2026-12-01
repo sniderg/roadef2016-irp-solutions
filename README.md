@@ -99,10 +99,10 @@ Download the official instances and C# solution checkers (`Checker_V1` v1.1 for 
 
 ```bash
 # Set A (V1 checker)
-Challenge_Roadef_EURO_Checker_V1.exe Instance_V_1.9.xml solutions/paper_30m/V_1.9.xml
+Challenge_Roadef_EURO_Checker_V1.exe Instance_V_1.9.xml solutions/paper_30m/A/V_1.9.xml
 
 # Sets B and X (V2 checker)
-Challenge_Roadef_EURO_Checker_V2.exe X4.xml solutions/paper_30m/X4.xml
+Challenge_Roadef_EURO_Checker_V2.exe X4.xml solutions/paper_30m/X/X4.xml
 ```
 
 All SHA-256 checksums for every solution file and official checker binary are recorded in `manifest_paper_30m.csv` and `manifest_best_observed.csv`.
