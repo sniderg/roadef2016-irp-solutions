@@ -3,6 +3,12 @@
 Officially checker-verified solutions improving on `solutions/best_observed/`, produced with `irp-highs 1.8.2` (Dec 2026).
 Every XML here is independently verified with the organizers' official C# V1/V2 checkers; full checksums are in `best/manifest.csv`.
 
+## Folder Layout
+
+- `best/A/` — Set A (V1 checker)
+- `best/B/` — Set B (V2 checker)
+- `best/X/` — Set X (V2 checker)
+
 | Instance | Set | Previous `best_observed` | New `best/` LR | Improvement | Official Cost | Official Delivered (kg) | External Benchmark |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | `V2.13` | B | 0.028455 | **0.028434** | -0.07% | 7581.00 | 266616.20 | 0.028875 (S17) |
