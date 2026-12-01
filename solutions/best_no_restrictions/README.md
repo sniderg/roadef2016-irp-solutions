@@ -1,10 +1,10 @@
-# All-Time Best Certified Solutions (`best/`)
+# All-Time Best Certified Solutions (`solutions/best_no_restrictions/`)
 
 Complete 31/31 officially checker-verified all-time-best archive combining **22 new record solutions** (Dec 2026) and **9 carried-over solutions** from `solutions/best_observed/`.
 
 - **Sets B + X vs. Official Contest Winner S17 (Kheiri 2020):** **19 / 20 wins** (5/5 Set X + 14/15 Set B)
 - **Set A vs. Hexaly 30m:** **10 / 11 wins + 1 exact tie (`V_1.8`)** — zero losses
-- Every XML is independently verified with the organizers' official C# V1/V2 checkers from the [ROADEF/EURO 2016 Instances and Checker page](https://roadef.org/challenge/2016/en/instances.php); SHA-256 checksums are in `best/manifest.csv`.
+- Every XML is independently verified with the organizers' official C# V1/V2 checkers from the [ROADEF/EURO 2016 Instances and Checker page](https://roadef.org/challenge/2016/en/instances.php); SHA-256 checksums are in `solutions/best_no_restrictions/manifest.csv`.
 
 ## Compute & Method
 
@@ -14,11 +14,11 @@ Complete 31/31 officially checker-verified all-time-best archive combining **22 
 
 ## Folder Layout
 
-- `best/A/` — Set A (11 instances, V1 checker)
-- `best/B/` — Set B (15 instances, V2 checker)
-- `best/X/` — Set X (5 instances, V2 checker)
+- `solutions/best_no_restrictions/A/` — Set A (11 instances, V1 checker)
+- `solutions/best_no_restrictions/B/` — Set B (15 instances, V2 checker)
+- `solutions/best_no_restrictions/X/` — Set X (5 instances, V2 checker)
 
-| Instance | Set | Previous `best_observed` | `best/` LR | vs. `best_observed` | Extra Run Time (M2) | External Benchmark | vs. External |
+| Instance | Set | Previous `best_observed` | `best_no_restrictions` LR | vs. `best_observed` | Extra Run Time (M2) | External Benchmark | vs. External |
 | :--- | :---: | ---: | ---: | ---: | ---: | :--- | ---: |
 | `V_1.1` | A | 0.027440 | 0.027440 | +0.00% | carried over | 0.027485 (Hexaly 30m) | **-0.16%** |
 | `V_1.2` | A | 0.027275 | 0.027275 | +0.00% | carried over | 0.027477 (Hexaly 30m) | **-0.74%** |

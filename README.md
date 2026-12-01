@@ -38,6 +38,7 @@ Under the official ROADEF/EURO 2016 normalized contest score $\sum_I \bigl(1 - \
 
 - `solutions/paper_30m/` — Exact 31 checker-verified XML solutions from the systematic 30-minute cold-start four-seed campaign reported in **Tables 4 and 6** of the manuscript (`manifest_paper_30m.csv`).
 - `solutions/best_observed/` — Best-of verified XML collection across all 31 instances (`manifest_best_observed.csv`), incorporating 12 additional improvements found during subsequent cold-start ablation and scaling experiments.
+- `solutions/best_no_restrictions/` — Unrestricted post-submission best-known certified XML archive across all 31 instances (including warm-start intensification passes on Apple M2; see `solutions/best_no_restrictions/README.md` and `manifest.csv`).
 - `benchmark_data/` — Per-seed CSV/JSONL logs supporting all statistical tests, scaling experiments, and ablations in the manuscript:
   - `campaign_30m_m2_per_seed.jsonl` (124 individual 30-minute seeds across all 31 instances; Tables 4 and 6)
   - `scaling_60s_300s_lp_ablation.csv` (42 logged single-seed 60 s / 300 s runs and four-stage HiGHS LP / zero-drop pruning checks; Table 3 and Section 6)
